@@ -1,0 +1,9 @@
+# Entorno virtual
+.venv/
+
+# Datos descargados (se regeneran con: python data/get_data.py)
+data/raw/
+data/*.csv
+data/Readme.txt
+
+__pycache__/
